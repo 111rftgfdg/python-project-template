@@ -1,0 +1,36 @@
+# Template files — DO NOT COMMIT raw content
+# Replace {{PROJECT_NAME}} with actual project name
+# Replace {{PACKAGE_NAME}} with actual package import name
+# Replace {{PROJECT_DESCRIPTION}} with actual description
+# Replace YEAR with current year
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+venv/
+.venv/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Project specific (replace with your project dirs)
+output/
+draft/
+_archive/
+data/
+*.log
+
+# OS

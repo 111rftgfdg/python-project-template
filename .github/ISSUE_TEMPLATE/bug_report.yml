@@ -1,0 +1,32 @@
+name: "🐛 Bug Report"
+description: "报告一个 Bug"
+title: "[Bug] "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: "## Bug 描述\n简明描述问题。"
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "复现步骤"
+      description: "如何一步步复现这个问题"
+      placeholder: "1. 进入...\n2. 点击...\n3. 看到错误"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "预期行为"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "实际行为"
+    validations:
+      required: true

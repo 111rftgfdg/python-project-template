@@ -1,0 +1,28 @@
+repos:
+  - repo: local
+    hooks:
+      - id: py-compile
+        name: py_compile
+        entry: python -m py_compile
+        language: system
+        types: [python]
+        pass_filenames: true
+        # 改为检查所有 Python 文件而非仅限于 src/
+        args: []
+
+  - repo: local
+    hooks:
+      - id: precommit-check-md
+        name: precommit-check-md
+        entry: python precommit_check_md.py
+        language: system
+        types: [markdown]
+        pass_filenames: true
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.15.12
+    hooks:
+      - id: ruff
+        args: [--fix, --exit-non-zero-on-fix]
+      - id: ruff-format
+        types: [python]
